@@ -738,9 +738,9 @@ export const pageContent: Record<Language, Record<Exclude<PageKey, "home">, Page
           body: "Secretary of the Board of Directors. Manages statutory records, board meeting minutes, official correspondence, and administrative documentation.",
         },
         {
-          eyebrow: "Board Trustee",
+          eyebrow: "Administrator",
           title: "Ms. Sasha-Vally Bastien",
-          body: "Trustee / Board Member. Participates in board deliberations, ensures programmatic alignment with the Foundation’s statutory mission, and supports organizational governance.",
+          body: "Administrator / Board Member. Participates in board deliberations, ensures programmatic alignment with the Foundation’s statutory mission, and supports organizational governance.",
         },
         {
           eyebrow: "Counselor",

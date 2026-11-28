@@ -287,14 +287,14 @@ function ContactDirectorySection({
     {
       id: "sasha-vally",
       name: "Ms. Sasha-Vally Bastien",
-      role: { fr: "Administratrice", en: "Board Trustee" },
-      badge: { fr: "Conseil d’Administration", en: "Board Trustee" },
+      role: { fr: "Administratrice", en: "Administrator" },
+      badge: { fr: "Conseil d’Administration", en: "Board Administrator" },
       image: "/images/contact/contact-5.jpg",
       scope: {
         fr: "Gouvernance générale, adéquation des programmes avec la mission statutaire et veille de terrain.",
         en: "General governance, programmatic alignment with the statutory mission, and field support.",
       },
-      actionLabel: { fr: "Contacter l’Administratrice", en: "Contact Trustee" },
+      actionLabel: { fr: "Contacter l’Administratrice", en: "Contact Administrator" },
     },
     {
       id: "pierre",
@@ -427,7 +427,7 @@ function ContactPanel({
     { id: "jean-ronald", fr: "Mr. Jean-Ronald Legouté (Vice-Présidence)", en: "Mr. Jean-Ronald Legouté (Vice President)" },
     { id: "vanessa", fr: "Mrs. Vanessa R. Bastien-Joseph (Trésorerie)", en: "Mrs. Vanessa R. Bastien-Joseph (Treasurer)" },
     { id: "corie-henrie", fr: "Ms. Corie-Henrie Bastien (Secrétariat)", en: "Ms. Corie-Henrie Bastien (Secretary)" },
-    { id: "sasha-vally", fr: "Ms. Sasha-Vally Bastien (Administration)", en: "Ms. Sasha-Vally Bastien (Trustee)" },
+    { id: "sasha-vally", fr: "Ms. Sasha-Vally Bastien (Administration)", en: "Ms. Sasha-Vally Bastien (Administrator)" },
     { id: "pierre", fr: "Mr. Geraldyr Lourdy Pierre (Conseil & Orientation)", en: "Mr. Geraldyr Lourdy Pierre (Counselor)" },
   ];
 

@@ -132,6 +132,23 @@ describe("Blessed Vally Foundation - Official Directory & Addresses", () => {
     expect(frCorp.body).toContain("Florida Non-Profit Corporation");
     expect(frCorp.body).toContain("Dr. Vally D. Jn.-Ls. Legouté");
   });
+
+  it("consistently designates Sasha-Vally Bastien as Administratrice (FR) and Administrator (EN)", () => {
+    const frLeadership = pageContent.fr.leadership.sections.find((s) => s.title.includes("Sasha-Vally"));
+    expect(frLeadership?.eyebrow).toBe("Administratrice");
+    expect(frLeadership?.body).toContain("Administratrice au Conseil");
+
+    const enLeadership = pageContent.en.leadership.sections.find((s) => s.title.includes("Sasha-Vally"));
+    expect(enLeadership?.eyebrow).toBe("Administrator");
+    expect(enLeadership?.body).toContain("Administrator / Board Member");
+    expect(enLeadership?.body).not.toContain("Trustee");
+
+    const frTax = pageContent.fr.taxStatus.sections.find((s) => s.body.includes("Sasha-Vally"));
+    expect(frTax?.body).toContain("Administratrice : Sasha-Vally Bastien");
+
+    const enTax = pageContent.en.taxStatus.sections.find((s) => s.body.includes("Sasha-Vally"));
+    expect(enTax?.body).toContain("Administrator: Sasha-Vally Bastien");
+  });
 });
 
 describe("Blessed Vally Foundation - Blog & Carousel Integration", () => {
