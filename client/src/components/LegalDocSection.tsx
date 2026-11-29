@@ -367,8 +367,8 @@ export default function LegalDocSection({ pageKey, language }: LegalDocSectionPr
                   {isFr ? "Téléphones officiels (États-Unis)" : "Official Telephones (USA)"}
                 </span>
                 <div className="legal-contact-card__row">
-                  <a href="tel:+19548605690" className="legal-contact-link">+1 (954) 860-5690</a>
-                  <CopyButton text="+1 (954) 860-5690" label={isFr ? "Copier" : "Copy"} />
+                  <a href="tel:+18456557399" className="legal-contact-link">+1 (845) 655-7399</a>
+                  <CopyButton text="+1 (845) 655-7399" label={isFr ? "Copier" : "Copy"} />
                 </div>
                 <div className="legal-contact-card__row" style={{ marginTop: "2px" }}>
                   <a href="tel:+17864430472" className="legal-contact-link" style={{ fontSize: "13px" }}>+1 (786) 443-0472</a>

@@ -179,7 +179,7 @@ function LeadershipGovernanceSection({ language }: { language: Language }) {
                 <h4>{language === "fr" ? "Supervision exécutive directe" : "Direct Executive Oversight"}</h4>
                 <p>
                   {language === "fr"
-                    ? "Gouvernance assurée directement par la fondatrice Dre Vally et le conseil pour préserver la vision chrétienne et l'impact local."
+                    ? "Gouvernance assurée directement par la fondatrice Dr. Vally et le conseil pour préserver la vision chrétienne et l'impact local."
                     : "Active oversight provided directly by Founder Dr. Vally and the board to preserve Christian integrity and local impact."}
                 </p>
               </div>

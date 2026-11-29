@@ -462,7 +462,7 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
                 : "“Our community is our responsibility, but our ultimate mission is to win souls for Christ through concrete actions of love and service.”"}
             </p>
             <span className="haiti-spiritual-banner__author">
-              — {language === "fr" ? "Dr. Vally DOCTEUR JEAN-LOUIS, Fondatrice & Présidente" : "Dr. Vally D. Jn.-Ls. Legouté, Founder & President"}
+              — {language === "fr" ? "Dr. Vally D. Jn.-Ls. Legouté, Fondatrice & Présidente" : "Dr. Vally D. Jn.-Ls. Legouté, Founder & President"}
             </span>
           </div>
         </div>
@@ -597,7 +597,7 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
         </div>
       </div>
 
-      {/* 2. URGENT FOUNDER APPEAL (Authentic Message from Dr. Vally DOCTEUR JEAN-LOUIS) */}
+      {/* 2. URGENT FOUNDER APPEAL (Authentic Message from Dr. Vally D. Jn.-Ls. Legouté) */}
       <div className="section-space">
         <div className="container">
           <div className="haiti-founder-appeal">
@@ -623,8 +623,8 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
                       src="/images/contact/contact-1.jpg"
                       alt={
                         language === "fr"
-                          ? "Dr. Vally DOCTEUR JEAN-LOUIS, Fondatrice et Présidente"
-                          : "Dr. Vally DOCTEUR JEAN-LOUIS, Founder & President"
+                          ? "Dr. Vally D. Jn.-Ls. Legouté, Fondatrice et Présidente"
+                          : "Dr. Vally D. Jn.-Ls. Legouté, Founder & President"
                       }
                       className="haiti-founder-appeal__img"
                     />
@@ -635,11 +635,11 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
                     </div>
                   </div>
                   <div className="haiti-founder-appeal__founder-info">
-                    <h4>Dr. Vally DOCTEUR JEAN-LOUIS</h4>
+                    <h4>Dr. Vally D. Jn.-Ls. Legouté</h4>
                     <p>
                       {language === "fr"
-                        ? "Fondatrice & Présidente de la Fondation Blessed Vally"
-                        : "Founder & President of Blessed Vally Foundation"}
+                        ? "Fondatrice & Présidente (En Haïti : Dr. Vally Docteur Jean-Louis)"
+                        : "Founder & President (In Haiti: Dr. Vally Docteur Jean-Louis)"}
                     </p>
                     <span className="haiti-founder-appeal__own-funds">
                       {language === "fr"
@@ -660,13 +660,13 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
                 <div className="haiti-founder-appeal__quote-box">
                   <p>
                     {language === "fr"
-                      ? "« La fondatrice, Dr. Vally DOCTEUR JEAN-LOUIS, se sent touchée de voir la communauté privée d’eau potable et utilise des moyens archaïques pour leurs besoins en eau potable et sanitaire, sollicite l’aide de tous pour la construction d’un réservoir d’eau et d’un bloc sanitaire de quatre WC pour desservir la communauté en attendant de construire les immeubles de la fondation qui logeront ses bureaux, l’école, le dépôt de provisions alimentaires, et le centre de santé."
-                      : "“The founder, Dr. Vally DOCTEUR JEAN-LOUIS, is deeply moved seeing the community deprived of clean drinking water and forced to rely on rudimentary means for their essential water and sanitation needs. She earnestly appeals for everyone's support to build a clean drinking water reservoir and a modern sanitary block of four toilets to serve the community, while completing the foundation buildings that will house offices, the school, food storage, and a health clinic."}
+                      ? "« La fondatrice, Dr. Vally D. Jn.-Ls. Legouté (connue en Haïti sous le nom de Dr. Vally Docteur Jean-Louis), se sent touchée de voir la communauté privée d’eau potable et utilise des moyens archaïques pour leurs besoins en eau potable et sanitaire, sollicite l’aide de tous pour la construction d’un réservoir d’eau et d’un bloc sanitaire de quatre WC pour desservir la communauté en attendant de construire les immeubles de la fondation qui logeront ses bureaux, l’école, le dépôt de provisions alimentaires, et le centre de santé."
+                      : "“The founder, Dr. Vally D. Jn.-Ls. Legouté (known in Haiti as Dr. Vally Docteur Jean-Louis), is deeply moved seeing the community deprived of clean drinking water and forced to rely on rudimentary means for their essential water and sanitation needs. She earnestly appeals for everyone's support to build a clean drinking water reservoir and a modern sanitary block of four toilets to serve the community, while completing the foundation buildings that will house offices, the school, food storage, and a health clinic."}
                   </p>
                   <p>
                     {language === "fr"
-                      ? "Les photos vous diront ce que Dr. Jean-Louis a déjà réalisé de ses propres fonds et espère, dans le futur, recevoir de l’aide pour pouvoir continuer avec la construction de l’immeuble pour tous les projets."
-                      : "The photos bear witness to what Dr. Jean-Louis has already built from her own personal resources, with the fervent hope of receiving partner support to complete the facility for all ongoing programs."}
+                      ? "Les photos vous diront ce que Dr. Vally D. Jn.-Ls. Legouté a déjà réalisé de ses propres fonds et espère, dans le futur, recevoir de l’aide pour pouvoir continuer avec la construction de l’immeuble pour tous les projets."
+                      : "The photos bear witness to what Dr. Vally D. Jn.-Ls. Legouté has already built from her own personal resources, with the fervent hope of receiving partner support to complete the facility for all ongoing programs."}
                   </p>
                   <p className="haiti-founder-appeal__bank-note">
                     {language === "fr"
@@ -709,7 +709,7 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
                     <ArrowRight size={16} />
                   </a>
                   <a href={routePaths.contact} className="button button--paper">
-                    {language === "fr" ? "Contacter Dr. Jean-Louis" : "Contact Dr. Jean-Louis"}
+                    {language === "fr" ? "Contacter Dr. Vally D. Jn.-Ls. Legouté" : "Contact Dr. Vally D. Jn.-Ls. Legouté"}
                   </a>
                   <div className="haiti-founder-appeal__direct-call">
                     <Phone size={14} />

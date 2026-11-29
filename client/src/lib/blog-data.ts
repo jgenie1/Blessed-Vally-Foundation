@@ -31,8 +31,8 @@ export const blogPosts: BlogPost[] = [
       en: "Recent News: Access to Clean Water, Artesian Well and Growth in Brostage",
     },
     excerpt: {
-      fr: "La fondatrice, Dr Vally Jean-Louis, ressent profondément l’impact de la privation d’eau potable à Brostage. Découvrez le projet d’établissement d’un réseau hydraulique, d’un puits artésien et de blocs sanitaires.",
-      en: "Founder Dr. Vally Jean-Louis deeply feels the weight of clean water scarcity in Brostage. Learn about our hydraulic initiative establishing an artesian well, filtration cisterns and sanitation blocks.",
+      fr: "La fondatrice, Dr. Vally D. Jn.-Ls. Legouté, ressent profondément l’impact de la privation d’eau potable à Brostage. Découvrez le projet d’établissement d’un réseau hydraulique, d’un puits artésien et de blocs sanitaires.",
+      en: "Founder Dr. Vally D. Jn.-Ls. Legouté deeply feels the weight of clean water scarcity in Brostage. Learn about our hydraulic initiative establishing an artesian well, filtration cisterns and sanitation blocks.",
     },
     quote: {
       fr: "« L'eau est un bien essentiel qui incarne la vie ; une eau salubre est cruciale pour la santé de chaque enfant et de chaque famille. »",
@@ -40,16 +40,16 @@ export const blogPosts: BlogPost[] = [
     },
     content: {
       fr: [
-        "La fondatrice, Dr Vally Jean-Louis, ressent profondément l’impact de la privation d’eau potable dans la communauté de Brostage. Actuellement, les résidents utilisent des moyens archaïques pour pourvoir à leurs besoins en eau potable. Il est important de nous rappeler que l’eau est un bien essentiel. Elle incarne la vie ; une eau salubre est cruciale pour la préservation de la santé.",
-        "Nous croyons fermement que tout être humain devrait avoir accès à l’eau potable, c’est pourquoi nous avons entrepris un projet visant à établir un réseau hydraulique à Brostage. Le cœur de ce projet sera un puits artésien qui alimentera des réservoirs dotés de filtres pour rendre l’eau buvable. Dre Jean-Louis prévoit également construire des blocs sanitaires.",
-        "Dre Jean-Louis a des projets ambitieux, mais elle ne peut l’accomplir toute seule. La Blessed Vally Foundation est en cours de construction et évoluera pour inclure une école, un entrepôt destiné à stocker des provisions alimentaires pour les besoins de la communauté, ainsi qu’un centre de santé.",
+        "La fondatrice, Dr. Vally D. Jn.-Ls. Legouté (connue en Haïti sous le nom de Dr. Vally Docteur Jean-Louis), ressent profondément l’impact de la privation d’eau potable dans la communauté de Brostage. Actuellement, les résidents utilisent des moyens archaïques pour pourvoir à leurs besoins en eau potable. Il est important de nous rappeler que l’eau est un bien essentiel. Elle incarne la vie ; une eau salubre est cruciale pour la préservation de la santé.",
+        "Nous croyons fermement que tout être humain devrait avoir accès à l’eau potable, c’est pourquoi nous avons entrepris un projet visant à établir un réseau hydraulique à Brostage. Le cœur de ce projet sera un puits artésien qui alimentera des réservoirs dotés de filtres pour rendre l’eau buvable. Dr. Vally D. Jn.-Ls. Legouté prévoit également construire des blocs sanitaires.",
+        "Dr. Vally D. Jn.-Ls. Legouté a des projets ambitieux, mais elle ne peut l’accomplir toute seule. La Blessed Vally Foundation est en cours de construction et évoluera pour inclure une école, un entrepôt destiné à stocker des provisions alimentaires pour les besoins de la communauté, ainsi qu’un centre de santé.",
         "Nous accueillons avec gratitude toutes les personnes qui souhaiteraient contribuer à cette noble cause. Les donateurs se trouvant en Haïti pourront faire des dons à travers les comptes en banque de la fondation ; les donateurs se trouvant à l’étranger pourront envoyer leurs dons par virement ou chèque à la Bank of America.",
         "Les avancées déjà réalisées dans le cadre des projets de la Fondation sont détaillées sur le site afin de voir ce que nous avons déjà fait concrètement jusqu’à présent. Nous comptons sur le soutien de tous pour réaliser nos rêves et contribuer au bien-être durable des résidents de Brostage.",
       ],
       en: [
-        "Our founder, Dr. Vally Jean-Louis, deeply understands the critical impact of clean water scarcity in the Brostage community. Currently, local families have had to rely on archaic and vulnerable methods to meet their daily water needs. Water is an essential human right—it embodies life, and pure drinking water is fundamental to safeguarding community health.",
+        "Our founder, Dr. Vally D. Jn.-Ls. Legouté (known in Haiti as Dr. Vally Docteur Jean-Louis), deeply understands the critical impact of clean water scarcity in the Brostage community. Currently, local families have had to rely on archaic and vulnerable methods to meet their daily water needs. Water is an essential human right—it embodies life, and pure drinking water is fundamental to safeguarding community health.",
         "We firmly believe that every person deserves reliable access to clean water. For this reason, the Foundation initiated an ambitious hydraulic project in Brostage. The cornerstone is an artesian well feeding secure filtration cisterns to make drinking water safely accessible across the village. Sanitation and hygiene blocks are being built simultaneously.",
-        "Dr. Jean-Louis carries a comprehensive long-term vision, but lasting community transformation requires collective commitment. Blessed Vally Foundation is currently developing an educational campus that will encompass a school, food storage facilities to support nutritional needs, and a local community health center.",
+        "Dr. Vally D. Jn.-Ls. Legouté carries a comprehensive long-term vision, but lasting community transformation requires collective commitment. Blessed Vally Foundation is currently developing an educational campus that will encompass a school, food storage facilities to support nutritional needs, and a local community health center.",
         "We welcome all who are moved to stand alongside us in this mission. Supporters in Haiti can contribute through local banking channels, while international supporters in the United States and abroad can give securely via Bank of America deposit, Zelle, or direct wire transfer.",
         "The progress already completed on our grounds in Dondon is documented across this platform. We remain deeply grateful for the partners, families and donors who help turn these milestones into a lasting reality for the children of Brostage.",
       ],
@@ -113,8 +113,8 @@ export const blogPosts: BlogPost[] = [
       en: "Word from the Founder: Our Community is Our Responsibility",
     },
     excerpt: {
-      fr: "« Notre communauté est notre responsabilité, mais notre mission ultime est de gagner des âmes pour Christ à travers des actions concrètes d’amour et de service. » Le message fondateur de Dre Vally Jean-Louis.",
-      en: "“Our community is our responsibility, but our ultimate mission is to win souls for Christ through concrete actions of love and service.” Founder Dr. Vally Jean-Louis shares Blessed Vally Foundation’s spiritual heartbeat.",
+      fr: "« Notre communauté est notre responsabilité, mais notre mission ultime est de gagner des âmes pour Christ à travers des actions concrètes d’amour et de service. » Le message fondateur de Dr. Vally D. Jn.-Ls. Legouté.",
+      en: "“Our community is our responsibility, but our ultimate mission is to win souls for Christ through concrete actions of love and service.” Founder Dr. Vally D. Jn.-Ls. Legouté shares Blessed Vally Foundation’s spiritual heartbeat.",
     },
     quote: {
       fr: "« Notre communauté est notre responsabilité, mais notre mission ultime est de gagner des âmes pour Christ à travers des actions concrètes d’amour et de service. »",
