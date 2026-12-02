@@ -277,7 +277,7 @@ function ContactDirectorySection({
       name: "Ms. Corie-Henrie Bastien",
       role: { fr: "Secrétaire", en: "Secretary" },
       badge: { fr: "Secrétariat du Conseil", en: "Board Secretariat" },
-      image: "/images/contact/contact-4.jpg",
+      image: "/images/contact/contact-5.jpg",
       scope: {
         fr: "Tenue des registres statutaires, procès-verbaux des assemblées et correspondances officielles.",
         en: "Statutory records maintenance, meeting minutes, and official correspondence.",
@@ -289,7 +289,7 @@ function ContactDirectorySection({
       name: "Ms. Sasha-Vally Bastien",
       role: { fr: "Administratrice", en: "Administrator" },
       badge: { fr: "Conseil d’Administration", en: "Board Administrator" },
-      image: "/images/contact/contact-5.jpg",
+      image: "/images/contact/contact-4.jpg",
       scope: {
         fr: "Gouvernance générale, adéquation des programmes avec la mission statutaire et veille de terrain.",
         en: "General governance, programmatic alignment with the statutory mission, and field support.",

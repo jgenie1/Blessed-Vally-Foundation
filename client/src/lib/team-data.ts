@@ -91,7 +91,7 @@ export const teamMembers: TeamMember[] = [
       fr: "Secrétariat du Conseil",
       en: "Board Secretariat",
     },
-    image: "/images/contact/contact-4.jpg",
+    image: "/images/contact/contact-5.jpg",
     note: {
       fr: "Assure la tenue des registres statutaires, la rédaction des procès-verbaux des assemblées, la correspondance officielle et le suivi des formalités administratives.",
       en: "Maintains statutory corporate records, drafts official board meeting minutes, coordinates formal correspondence, and oversees administrative compliance.",
@@ -113,7 +113,7 @@ export const teamMembers: TeamMember[] = [
       fr: "Administration du Conseil",
       en: "Board Administrator",
     },
-    image: "/images/contact/contact-5.jpg",
+    image: "/images/contact/contact-4.jpg",
     note: {
       fr: "Participe aux délibérations du Conseil, veille à l'adéquation des projets avec la mission statutaire de la Fondation et appuie la gouvernance générale.",
       en: "Participates in board deliberations, ensures programmatic alignment with the Foundation’s statutory mission, and supports organizational governance.",

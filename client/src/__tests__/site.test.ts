@@ -149,6 +149,14 @@ describe("Blessed Vally Foundation - Official Directory & Addresses", () => {
     const enTax = pageContent.en.taxStatus.sections.find((s) => s.body.includes("Sasha-Vally"));
     expect(enTax?.body).toContain("Administrator: Sasha-Vally Bastien");
   });
+
+  it("maps the right photos to Corie-Henrie Bastien (contact-5.jpg) and Sasha-Vally Bastien (contact-4.jpg)", async () => {
+    const { teamMembers } = await import("../lib/team-data");
+    const corie = teamMembers.find((m) => m.id === "corie-henrie");
+    const sasha = teamMembers.find((m) => m.id === "sasha-vally");
+    expect(corie?.image).toBe("/images/contact/contact-5.jpg");
+    expect(sasha?.image).toBe("/images/contact/contact-4.jpg");
+  });
 });
 
 describe("Blessed Vally Foundation - Blog & Carousel Integration", () => {
