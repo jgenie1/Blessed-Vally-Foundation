@@ -51,7 +51,7 @@ export default function FoundersCorner({
             </div>
 
             {/* Core Spiritual Conviction Quote */}
-            <div className="founders-corner__quote" style={{ borderLeftColor: "var(--teal)" }}>
+            <div className="founders-corner__quote">
               <p>
                 {language === "fr"
                   ? "« Notre communauté est notre responsabilité, mais notre mission ultime est de gagner des âmes pour Christ à travers des actions concrètes d’amour et de service. »"
@@ -61,7 +61,7 @@ export default function FoundersCorner({
             </div>
 
             {/* Founder's Motto */}
-            <div className="founders-corner__quote" style={{ borderLeftColor: "var(--gold)" }}>
+            <div className="founders-corner__quote">
               <p>
                 {language === "fr"
                   ? "« Si Dieu a fait de moi cette femme bénie, Il le fera pour les enfants de Brostage aussi. »"
@@ -84,11 +84,12 @@ export default function FoundersCorner({
             </h2>
 
             {/* Official Message from the Founder */}
-            <div className="founder-official-message" style={{ background: "rgba(224, 86, 36, 0.05)", borderLeft: "4px solid var(--coral)", padding: "18px 22px", borderRadius: "2px", marginBottom: "22px" }}>
-              <h4 style={{ margin: "0 0 8px", font: "600 13px 'Fraunces', serif", letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--coral-dark)" }}>
+            <div className="founder-official-message">
+              <p className="eyebrow" style={{ marginBottom: 10 }}>
+                <span className="eyebrow-dot" />
                 {language === "fr" ? "Message officiel de la Fondatrice" : "Official Message from the Founder"}
-              </h4>
-              <p style={{ margin: 0, font: "italic 15px/1.6 'Fraunces', serif", color: "var(--ink)" }}>
+              </p>
+              <p className="founder-official-message__body">
                 {language === "fr"
                   ? "« Notre communauté est notre responsabilité, mais notre mission ultime est de gagner des âmes pour Christ à travers des actions concrètes d’amour et de service. L'Évangile nous appelle à joindre la foi vivante à des œuvres concrètes qui transforment les vies. Nous nous engageons résolument pour l'évangélisation, l'éducation chrétienne d'excellence et l'implantation d'établissements scolaires chrétiens aux États-Unis et en Haïti, afin d'ouvrir un avenir d'espérance à chaque enfant. »"
                   : "“Our community is our responsibility, but our ultimate mission is to win souls for Christ through concrete actions of love and service. The Gospel calls us to unite living faith with tangible deeds that transform lives. We are steadfastly committed to evangelism, Christian educational excellence, and the establishment of Christian schools in the United States and Haiti, opening a future of hope for every child.”"}

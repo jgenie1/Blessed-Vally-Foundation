@@ -1005,8 +1005,8 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
                 ? "Delmas : Notre nouvelle construction et la Résidence Missionnaire"
                 : "Delmas: Our Newly Started Construction & Missionary Residence"}
             </h2>
-            <div className="delmas-quote-callout" style={{ background: "rgba(224,86,36,0.06)", borderLeft: "4px solid var(--coral)", padding: "14px 18px", borderRadius: "2px", margin: "16px 0 20px" }}>
-              <p style={{ margin: 0, font: "italic 15px/1.5 'Fraunces', serif", color: "var(--ink)" }}>
+            <div className="delmas-quote-callout">
+              <p>
                 {language === "fr"
                   ? "« Pour les travaux en cours à Delmas, nous venons de commencer la construction. » — La Fondation Blessed Vally documente chaque étape avec authenticité."
                   : "“For our ongoing work in Delmas, we have just started construction.” — Blessed Vally Foundation documents every milestone with complete transparency."}

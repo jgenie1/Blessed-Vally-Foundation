@@ -379,9 +379,10 @@ function ContactDirectorySection({
         {/* Cross-Link to Leadership */}
         <div className="team-sync-banner">
           <div className="team-sync-banner__content">
-            <span className="team-sync-banner__badge">
+            <p className="eyebrow" style={{ marginBottom: 4 }}>
+              <span className="eyebrow-dot" />
               {language === "fr" ? "Biographies & Gouvernance" : "Biographies & Governance"}
-            </span>
+            </p>
             <h4>
               {language === "fr"
                 ? "Découvrez l’histoire de notre fondatrice et la vision de nos dirigeants."
