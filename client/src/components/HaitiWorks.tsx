@@ -21,6 +21,7 @@ import {
   UtensilsCrossed,
 } from "lucide-react";
 import { routePaths, type Language } from "@/lib/site-content";
+import CampusMasterplanShowcase from "@/components/CampusMasterplanShowcase";
 
 export interface WorkPhoto {
   id: string;
@@ -36,6 +37,18 @@ export interface WorkPhoto {
 }
 
 export const worksGallery: WorkPhoto[] = [
+  {
+    id: "plan-directeur-brostage",
+    num: "00",
+    image: "/images/travaux/plan-directeur-brostage.jpg",
+    category: "building",
+    tagFr: "Plan Directeur • APS (PM-01)",
+    tagEn: "Masterplan • APS (PM-01)",
+    titleFr: "Esquisse architecturale du Campus de Brostage – Dondon",
+    titleEn: "Architectural Masterplan of Brostage – Dondon Campus",
+    descFr: "Plan directeur d’aménagement et de construction (APS) regroupant les 10 pôles du campus : Sanctuaire chrétien, École chrétienne, Centre de santé, Bureaux, Cafétéria, Magasin communautaire, Eau potable, Blocs sanitaires, Dortoir scolaire et Résidence.",
+    descEn: "Master development and construction plan (APS) uniting all 10 campus facilities: Christian Sanctuary, School, Health Center, Offices, Cafeteria, Community Store, Clean Water Station, Sanitation Blocks, Dormitory, and Residence.",
+  },
   {
     id: "facade-colonnes",
     num: "01",
@@ -467,6 +480,9 @@ export default function HaitiWorksSection({ language }: { language: Language }) 
           </div>
         </div>
       </div>
+
+      {/* 0B. ESQUISSE ARCHITECTURALE & PLAN DIRECTEUR – CAMPUS DE BROSTAGE, DONDON */}
+      <CampusMasterplanShowcase language={language} variant="haiti" />
 
       {/* 1. PROJETS PRIORITAIRES – BROSTAGE, DONDON, HAÏTI */}
       <div className="section-space haiti-priority-projects-section" id="projets-prioritaires">

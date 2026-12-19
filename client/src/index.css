@@ -5115,6 +5115,481 @@ blockquote { position: relative; max-width: 700px; margin: 39px 0 0; padding: 24
   cursor: pointer;
 }
 
+/* ==========================================================================
+   Campus Masterplan Showcase (Plan Directeur APS – Brostage, Dondon)
+   ========================================================================== */
+
+.masterplan-showcase--home {
+  background: var(--sand);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.masterplan-showcase--haiti {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.masterplan-showcase__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: end;
+  margin-bottom: 36px;
+}
+
+.masterplan-showcase__header-copy h2 {
+  margin: 0;
+  font: 500 clamp(32px, 4.2vw, 54px)/1.05 "Fraunces", serif;
+  letter-spacing: -0.045em;
+  color: var(--ink);
+}
+
+.masterplan-showcase__lead {
+  margin: 18px 0 0;
+  max-width: 680px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.masterplan-showcase__meta-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.masterplan-showcase--haiti .masterplan-showcase__meta-box {
+  background: var(--sand);
+}
+
+.masterplan-meta-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.masterplan-meta-row + .masterplan-meta-row {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.masterplan-meta-row__label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.masterplan-meta-row__val {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.masterplan-meta-row__val svg {
+  color: var(--coral-dark);
+  flex-shrink: 0;
+}
+
+/* Blueprint Display Board */
+.masterplan-board {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  box-shadow: 0 20px 48px -14px rgba(16, 42, 67, 0.13);
+  overflow: hidden;
+}
+
+.masterplan-board__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.masterplan-board__notice {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.masterplan-board__tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.masterplan-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--coral);
+  color: var(--white);
+  border: 1px solid var(--coral);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.masterplan-tool-btn:hover {
+  background: var(--coral-dark);
+  border-color: var(--coral-dark);
+}
+
+.masterplan-tool-btn--ghost {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: var(--white);
+}
+
+.masterplan-tool-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.masterplan-board__canvas {
+  position: relative;
+  padding: clamp(10px, 2vw, 22px);
+  background: #ffffff;
+  cursor: zoom-in;
+  outline: none;
+}
+
+.masterplan-board__canvas:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: -4px;
+}
+
+.masterplan-board__img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(16, 42, 67, 0.12);
+  border-radius: 2px;
+  transition: transform 0.3s ease;
+}
+
+.masterplan-board__zoom-hint {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: var(--sand);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.masterplan-board__zoom-hint svg {
+  color: var(--coral-dark);
+  flex-shrink: 0;
+}
+
+/* 10 Numbered Campus Facilities Grid */
+.masterplan-legend {
+  margin-top: 40px;
+}
+
+.masterplan-legend__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.masterplan-legend__head h3 {
+  margin: 0;
+  font: 500 clamp(20px, 2.4vw, 26px)/1.2 "Fraunces", serif;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.masterplan-legend__head p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.masterplan-legend__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.masterplan-facility-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.masterplan-showcase--haiti .masterplan-facility-card {
+  background: var(--sand);
+}
+
+.masterplan-facility-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(16, 42, 67, 0.32);
+  box-shadow: 0 10px 24px rgba(16, 42, 67, 0.06);
+}
+
+.masterplan-facility-card__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 2px;
+  font: 600 13px/1 "Fraunces", serif;
+  color: var(--white);
+  background: var(--ink);
+}
+
+.masterplan-facility-card__num--spiritual { background: #3b5998; }
+.masterplan-facility-card__num--education { background: #2b6cb0; }
+.masterplan-facility-card__num--health { background: #b95f43; }
+.masterplan-facility-card__num--admin { background: var(--ink); }
+.masterplan-facility-card__num--community { background: #9c6f24; }
+.masterplan-facility-card__num--technical { background: var(--leaf); }
+.masterplan-facility-card__num--residential { background: #436b55; }
+
+.masterplan-facility-card__body h4 {
+  margin: 0 0 5px;
+  font: 500 16px/1.22 "Fraunces", serif;
+  color: var(--ink);
+}
+
+.masterplan-facility-card__body p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Footer row */
+.masterplan-showcase__footer {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.masterplan-showcase__footer-note {
+  margin: 0;
+  max-width: 640px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.masterplan-showcase__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Fullscreen Interactive HD Zoom Modal */
+.masterplan-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(16, 42, 67, 0.94);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(10px, 2vw, 24px);
+}
+
+.masterplan-modal__dialog {
+  width: 100%;
+  max-width: 1520px;
+  height: 92vh;
+  background: var(--paper);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+.masterplan-modal__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  background: var(--ink);
+  color: var(--white);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.masterplan-modal__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.masterplan-modal__code {
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--coral);
+  color: var(--white);
+  border-radius: 2px;
+}
+
+.masterplan-modal__title strong {
+  font: 500 16px/1.2 "Fraunces", serif;
+}
+
+.masterplan-modal__controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.masterplan-modal__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.masterplan-modal__btn:hover {
+  background: var(--coral);
+  border-color: var(--coral);
+}
+
+.masterplan-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.masterplan-modal__close:hover {
+  background: var(--coral);
+  border-color: var(--coral);
+}
+
+.masterplan-modal__viewport {
+  flex: 1;
+  overflow: auto;
+  background: #f4f1ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.masterplan-modal__viewport img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  cursor: zoom-in;
+  background: #fff;
+  box-shadow: 0 12px 36px rgba(16, 42, 67, 0.18);
+}
+
+.masterplan-modal__viewport.is-zoomed {
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.masterplan-modal__viewport.is-zoomed img {
+  max-width: none;
+  max-height: none;
+  width: 185%;
+  min-width: 1550px;
+  cursor: zoom-out;
+}
+
+@media (max-width: 1120px) {
+  .masterplan-legend__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .masterplan-showcase__header {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .masterplan-legend__grid {
+    grid-template-columns: 1fr;
+  }
+  .masterplan-modal__btn span {
+    display: none;
+  }
+}
+
 @media print {
   .site-header,
   .announcement-bar,

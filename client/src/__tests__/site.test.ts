@@ -289,6 +289,20 @@ describe("Blessed Vally Foundation - Priority Projects in Brostage, Dondon, Hait
     expect(prioritySection?.body).toContain("Status: Priority Projects Seeking Funding");
     expect(prioritySection?.body).toContain("demonstrate the love of Jesus Christ");
   });
+
+  it("exposes the Brostage Campus Masterplan (PM-01 APS) with all 10 numbered facilities", async () => {
+    const { MASTERPLAN_IMAGE_PATH, campusFacilities } = await import(
+      "../components/CampusMasterplanShowcase"
+    );
+    const { worksGallery } = await import("../components/HaitiWorks");
+
+    expect(MASTERPLAN_IMAGE_PATH).toBe("/images/travaux/plan-directeur-brostage.jpg");
+    expect(campusFacilities).toHaveLength(10);
+    expect(campusFacilities[0].num).toBe("01");
+    expect(campusFacilities[9].num).toBe("10");
+    expect(worksGallery[0].id).toBe("plan-directeur-brostage");
+    expect(worksGallery[0].image).toBe(MASTERPLAN_IMAGE_PATH);
+  });
 });
 
 

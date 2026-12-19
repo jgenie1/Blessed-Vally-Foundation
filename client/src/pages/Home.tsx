@@ -2,6 +2,7 @@ import { ArrowRight, MapPin, Quote } from "lucide-react";
 import { Link } from "wouter";
 import { ImpactBand, PillarCard, SectionIntro, Stat } from "@/components/SiteComponents";
 import HomePhotoCarousel from "@/components/HomePhotoCarousel";
+import CampusMasterplanShowcase from "@/components/CampusMasterplanShowcase";
 import { homeContent, pillars, newsCards, routePaths, type Language } from "@/lib/site-content";
 
 export default function Home({ language }: { language: Language }) {
@@ -85,6 +86,9 @@ export default function Home({ language }: { language: Language }) {
           </div>
         </div>
       </section>
+
+      {/* Architectural Masterplan Showcase – Brostage, Dondon Campus */}
+      <CampusMasterplanShowcase language={language} variant="home" />
 
       {/* Interactive Photo Carousel */}
       <HomePhotoCarousel language={language} />
